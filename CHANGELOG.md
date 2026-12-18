@@ -1,3 +1,18 @@
+# v1.5.1 December 18, 2026
+### Notes
+* bump Go 1.24.1 => 1.26.0 ([#491](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/491), [#493](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/493))
+* bump `github.com/hashicorp/terraform-plugin-framework` 1.15.1 => 1.19.0 ([#458](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/458), [#459](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/459), [#466](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/466), [#496](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/496))
+* bump `github.com/hashicorp/terraform-plugin-framework-validators` 0.18.0 => 0.19.0 ([#460](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/460))
+* bump `github.com/hashicorp/terraform-plugin-go` 0.28.0 => 0.31.0 ([#458](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/458), [#496](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/496))
+* bump `github.com/hashicorp/terraform-plugin-log` 0.9.0 => 0.11.0 ([#466](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/466), [#496](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/496))
+* bump `github.com/hashicorp/go-getter` 1.7.9 => 1.8.6 ([#476](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/476))
+* bump `golang.org/x/crypto` 0.39.0 => 0.55.0 ([#458](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/458), [#463](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/463), [#491](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/491))
+* bump `golang.org/x/net` 0.40.0 => 0.58.0 ([#458](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/458), [#463](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/463), [#491](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/491))
+* bump `google.golang.org/grpc` 1.72.1 => 1.83.2 ([#491](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/491))
+* bump `go.opentelemetry.io/otel` 1.34.0 => 1.47.0 ([#478](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/478), [#491](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/491), [#493](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/493))
+* bump `github.com/cloudflare/circl` 1.6.1 => 1.6.3 ([#470](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/470))
+* bump `github.com/klauspost/compress` 1.15.11 => 1.20.2 ([#487](https://github.com/pingidentity/terraform-provider-pingdirectory/pull/487))
+
 # v1.5.0 August 22, 2025
 ### Enhancements
 * Added support for PingDirectory version `10.3.0.0` and for latest patches.
